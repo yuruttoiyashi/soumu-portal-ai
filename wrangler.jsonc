@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "soumu-portal",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-06-12",
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "soumu-portal-db",
+      "database_id": "efc73949-e941-4c1b-a0cb-184b486b356c"
+    }
+  ],
+
+  "vectorize": [
+    {
+      "binding": "VECTORIZE",
+      "index_name": "soumu-portal-knowledge-prod",
+      "remote": true
+    }
+  ],
+
+  "ai": {
+    "binding": "AI",
+    "remote": true
+  }
+}
